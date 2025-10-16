@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 50px 20px;
+        }
+
+        .form-container {
+            background-color: #fff;
+            width: 100%;
+            max-width: 600px;
+            padding: 40px 45px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            font-size: 27px;
+            font-weight: 600;
+            color: #212529;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .form-field {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            color: #212529;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        label span {
+            color: #dc3545;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            font-size: 15px;
+            padding: 10px 12px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            color: #212529;
+            line-height: 1.5;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #adb5bd;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #86b7fe;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(13,110,253,0.25);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background-color: #0078d7;
+            color: white;
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+            font-size: 1.1em;
+            border: none;
+            outline: none;
+            cursor:pointer;
+            }
+
+        .boton:hover {
+            background-color: #005bb5;
+            }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Formulario de Contacto</h1>
+        <form>
+            <div class="form-field">
+                <label for="nombre">Nombre <span>*</span></label>
+                <input type="text" id="nombre" name="nombre" maxlength="30" placeholder="Ingresa tu nombre completo" required>
+            </div>
+
+            <div class="form-field">
+                <label for="email">Correo electrónico <span>*</span></label>
+                <input type="email" id="email" name="email" maxlength="100"placeholder="nombre@ejemplo.com" required>
+            </div>
+
+            <div class="form-field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" maxlength="9" placeholder="123 456 789">
+            </div>
+
+            <div class="form-field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí"></textarea>
+            </div>
+
+            <button type="submit" class="boton">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>
